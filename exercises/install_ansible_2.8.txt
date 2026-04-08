@@ -1,0 +1,32 @@
+
+
+#install helpers
+sudo yum install git tree mc  -y
+#install python3
+sudo yum install python3 -y
+
+#install pip
+sudo yum -y install python3-pip
+sudo pip3 install --upgrade pip
+
+#install ansible using pip
+
+pip3 install ansible --user
+
+#check version 
+ansible --version
+
+#test sshd is running
+
+sudo systemctl status sshd
+#Create studentX account and password of ansible
+#Create Ansible inventory file, default is /etc/ansible/hosts
+
+#generate ssh keys
+cd ~
+ssh-keygen
+cd .ssh
+ls
+cat id_rsa_pub #copy this public key
+
+
